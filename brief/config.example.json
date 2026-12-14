@@ -1,0 +1,65 @@
+{
+  "_comment": "Copy to brief/config.json (git-ignored) and edit.",
+  "reader_name": "Reader",
+  "timezone": "America/New_York",
+  "slots": {
+    "1730": "evening",
+    "0530": "morning"
+  },
+  "take_range": [
+    6,
+    10
+  ],
+  "watch_core_slots": 9,
+  "floor_sources": [
+    "BBC",
+    "NPR",
+    "Al Jazeera"
+  ],
+  "topic_priorities": {
+    "world affairs": 10,
+    "technology and AI": 10,
+    "domestic policy": 6.5,
+    "economy": 5,
+    "entertainment": 2
+  },
+  "pack_window_hours": 14,
+  "items_per_source": 12,
+  "ledger": "ledger.json",
+  "agent_command": [
+    "claude",
+    "-p"
+  ],
+  "sources": [
+    {
+      "name": "BBC World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "tier": "floor"
+    },
+    {
+      "name": "NPR News",
+      "url": "https://feeds.npr.org/1001/rss.xml",
+      "tier": "floor"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "tier": "floor"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "tier": "secondary"
+    },
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/feed/",
+      "tier": "secondary"
+    },
+    {
+      "name": "War on the Rocks",
+      "url": "https://warontherocks.com/feed/",
+      "tier": "secondary"
+    }
+  ]
+}

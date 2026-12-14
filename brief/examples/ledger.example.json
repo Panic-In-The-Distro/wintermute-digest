@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "timezone": "America/New_York",
+  "updated_at": "2026-01-15T17:20:00-05:00",
+  "source_floors": [
+    "BBC",
+    "NPR",
+    "Al Jazeera"
+  ],
+  "priorities": {
+    "world_affairs": 10,
+    "technology": 10,
+    "domestic_policy": 6.5,
+    "economy": 5,
+    "entertainment": 2
+  },
+  "watch_policy": {
+    "max_open_watches": 12,
+    "core_slots": 9,
+    "probation_slots": [
+      10,
+      11,
+      12
+    ],
+    "live_test": {
+      "fresh_coverage_hours": 48,
+      "dated_event_days": 7
+    },
+    "max_shown_events": 120,
+    "shown_event_retention_days": 7,
+    "parked_retention_days": 14
+  },
+  "last_brief": {
+    "slot": "1730",
+    "edition": "evening",
+    "delivered_at": "2026-01-15T17:41:00-05:00"
+  },
+  "shown_events": [
+    {
+      "id": "harbor-strike-2026-01",
+      "headline": "Northgate port strike enters second week",
+      "beat": "economy",
+      "urls": [
+        "https://example.com/news/northgate-port-strike"
+      ],
+      "last_facts": "Dockworkers at the fictional Northgate Port Authority extended their strike; two shipping lines rerouted. Talks resume Jan 19.",
+      "first_shown_at": "2026-01-08T05:41:00-05:00",
+      "last_shown_at": "2026-01-15T05:44:00-05:00"
+    },
+    {
+      "id": "example-labs-open-model",
+      "headline": "Example Labs releases an open-weight model",
+      "beat": "technology",
+      "urls": [
+        "https://example.com/news/example-labs-model"
+      ],
+      "last_facts": "Fictional Example Labs published weights for a mid-size model under a permissive license; independent benchmarks pending.",
+      "first_shown_at": "2026-01-14T17:40:00-05:00",
+      "last_shown_at": "2026-01-14T17:40:00-05:00"
+    }
+  ],
+  "open_watches": [
+    {
+      "id": "harbor-strike",
+      "slot": 1,
+      "tier": "core",
+      "label": "Northgate port strike",
+      "beat": "economy",
+      "priority": 5,
+      "hinge": "Whether talks on Jan 19 produce a framework deal or the strike spreads to the second port.",
+      "last_floor_coverage": {
+        "date": "2026-01-15",
+        "outlet": "BBC",
+        "url": "https://example.com/news/northgate-port-strike"
+      },
+      "next_dated_event": {
+        "date": "2026-01-19",
+        "what": "Talks resume"
+      },
+      "live_test": {
+        "checked_at": "2026-01-15T17:20:00-05:00",
+        "verdict": "PASS",
+        "evidence": "BBC 2026-01-15; talks dated Jan 19"
+      },
+      "revival_triggers": [
+        "strike called off",
+        "second port joins"
+      ],
+      "event_ids": [
+        "harbor-strike-2026-01"
+      ]
+    },
+    {
+      "id": "open-weight-race",
+      "slot": 2,
+      "tier": "core",
+      "label": "Open-weight model releases",
+      "beat": "technology",
+      "priority": 10,
+      "hinge": "Whether independent benchmarks confirm the claimed gains over the previous best open model.",
+      "last_floor_coverage": {
+        "date": "2026-01-14",
+        "outlet": "NPR",
+        "url": "https://example.com/news/example-labs-model"
+      },
+      "next_dated_event": null,
+      "live_test": {
+        "checked_at": "2026-01-15T17:20:00-05:00",
+        "verdict": "PASS",
+        "evidence": "NPR 2026-01-14"
+      },
+      "revival_triggers": [
+        "benchmark results published",
+        "license dispute"
+      ],
+      "event_ids": [
+        "example-labs-open-model"
+      ]
+    },
+    {
+      "id": "valdoria-election",
+      "slot": 10,
+      "tier": "probation",
+      "label": "Valdoria runoff vote",
+      "beat": "world_affairs",
+      "priority": 10,
+      "hinge": "Turnout and the losing side's response after the Feb 1 runoff.",
+      "last_floor_coverage": {
+        "date": "2026-01-14",
+        "outlet": "Al Jazeera",
+        "url": "https://example.com/news/valdoria-runoff"
+      },
+      "next_dated_event": {
+        "date": "2026-02-01",
+        "what": "Runoff vote"
+      },
+      "live_test": {
+        "checked_at": "2026-01-15T17:20:00-05:00",
+        "verdict": "PASS",
+        "evidence": "dated: runoff Feb 1"
+      },
+      "revival_triggers": [],
+      "event_ids": []
+    }
+  ],
+  "parked_watches": [
+    {
+      "id": "arctic-lane-pilot",
+      "parked_at": "2026-01-12T05:30:00-05:00",
+      "verdict": "STALE",
+      "reason": "no floor coverage since Jan 8; nothing dated",
+      "last_floor_coverage": {
+        "date": "2026-01-08",
+        "outlet": "BBC",
+        "url": "https://example.com/news/arctic-lane"
+      },
+      "revival_triggers": [
+        "first commercial transit announced",
+        "insurer pulls cover"
+      ]
+    }
+  ]
+}

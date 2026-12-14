@@ -1,0 +1,103 @@
+{
+  "_comment": "Copy to config.json (git-ignored) and edit. Secrets (API keys, email) go in environment variables / .env, never here.",
+  "stories_per_digest": 20,
+  "model": "claude-haiku-4-5-20251001",
+  "reserved_source": "Stratfor",
+  "guardian_sections": [
+    "world",
+    "technology",
+    "science",
+    "politics",
+    "environment"
+  ],
+  "interest_profile": "HIGH PRIORITY (relevance 7-10): international affairs and geopolitics, politics as hard news, technology and AI, space exploration, major science discoveries.\nMEDIUM PRIORITY (relevance 4-7): business and economics with broad impact, remarkable human interest (NOT celebrity), regional news with national implications, environment and energy policy.\nLOW PRIORITY / SKIP (relevance 1-4): celebrity, entertainment, sports (unless historic), crime without a policy angle, pure opinion, clickbait.\nQuality standards: journalistic rigor, clear sourcing, news analysis over opinion, global or national significance.",
+  "rss_feeds": {
+    "BBC World": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "BBC Technology": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "NPR News": "https://feeds.npr.org/1001/rss.xml",
+    "Al Jazeera": "https://www.aljazeera.com/xml/rss/all.xml",
+    "Ars Technica": "https://feeds.arstechnica.com/arstechnica/index",
+    "MIT Tech Review": "https://www.technologyreview.com/feed/",
+    "Wired": "https://www.wired.com/feed/rss",
+    "Science Daily": "https://www.sciencedaily.com/rss/all.xml",
+    "Quanta Magazine": "https://www.quantamagazine.org/feed/",
+    "Rest of World": "https://restofworld.org/feed/latest",
+    "The Economist Leaders": "https://www.economist.com/leaders/rss.xml",
+    "The Economist Intl": "https://www.economist.com/international/rss.xml",
+    "The Economist Finance": "https://www.economist.com/finance-and-economics/rss.xml",
+    "Foreign Policy": "https://foreignpolicy.com/feed/",
+    "Foreign Affairs": "https://www.foreignaffairs.com/rss.xml",
+    "Stratfor": "https://worldview.stratfor.com/rss.xml",
+    "Defense One": "https://www.defenseone.com/rss/all/",
+    "The Atlantic": "https://feeds.feedburner.com/TheAtlantic",
+    "Semafor": "https://www.semafor.com/rss.xml",
+    "Noema Magazine": "https://www.noemamag.com/feed/"
+  },
+  "source_bias": {
+    "_note": "Illustrative, subjective placeholders on a -5 (far left) to +5 (far right) scale. Replace with your own judgment or a rating service you trust, or delete the block.",
+    "BBC World": {
+      "score": -1,
+      "label": "Center-Left"
+    },
+    "NPR News": {
+      "score": -1.5,
+      "label": "Center-Left"
+    },
+    "Ars Technica": {
+      "score": -1,
+      "label": "Center-Left"
+    },
+    "MIT Tech Review": {
+      "score": 0,
+      "label": "Center"
+    },
+    "Wired": {
+      "score": -1,
+      "label": "Center-Left"
+    },
+    "The Economist Leaders": {
+      "score": 1,
+      "label": "Center-Right"
+    },
+    "Foreign Policy": {
+      "score": -0.5,
+      "label": "Center"
+    },
+    "Foreign Affairs": {
+      "score": 0,
+      "label": "Center"
+    },
+    "Al Jazeera": {
+      "score": -1.5,
+      "label": "Center-Left"
+    },
+    "Science Daily": {
+      "score": 0,
+      "label": "Neutral / Scientific"
+    },
+    "The Atlantic": {
+      "score": -1.5,
+      "label": "Center-Left"
+    },
+    "Stratfor": {
+      "score": 0,
+      "label": "Center"
+    },
+    "Defense One": {
+      "score": 0.5,
+      "label": "Center"
+    },
+    "Quanta Magazine": {
+      "score": 0,
+      "label": "Neutral / Scientific"
+    },
+    "Semafor": {
+      "score": 0,
+      "label": "Center"
+    },
+    "The Guardian": {
+      "score": -2.5,
+      "label": "Left"
+    }
+  }
+}
